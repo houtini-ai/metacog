@@ -4,3 +4,8 @@ research/*.pdf
 *.tgz
 .DS_Store
 Thumbs.db
+
+# Notes for coding agents and handovers, kept locally
+/CLAUDE.md
+/AGENTS.md
+/HANDOVER*.md
